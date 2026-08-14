@@ -1,0 +1,21 @@
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Archives de livraison
+*.zip
+
+# Fichiers des systèmes d'exploitation
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Réglages locaux des éditeurs
+.vscode/
+.idea/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*~

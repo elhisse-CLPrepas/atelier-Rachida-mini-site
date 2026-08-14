@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fiduciaire IA assiste le traitement des factures PDF avec contrôle humain, traçabilité et export Excel.">
+  <title>Fiduciaire IA — La comptabilité assistée, toujours contrôlée</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Fiduciaire IA — accueil">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span>Fiduciaire IA</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="solution.html">Solution</a>
+      <a href="fonctionnement.html">Fonctionnement</a>
+      <a href="controle.html">Contrôle</a>
+      <a class="nav-cta" href="contact.html">Demander une démonstration</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow">Assistance comptable pour fiduciaires marocaines</p>
+        <h1>Vos factures deviennent des données contrôlables.</h1>
+        <p class="lead">Fiduciaire IA extrait, classe et prépare les écritures de vos factures PDF. Chaque proposition reste vérifiable et soumise à la validation d’un professionnel.</p>
+        <div class="actions">
+          <a class="button primary" href="contact.html">Demander une démonstration</a>
+          <a class="button secondary" href="fonctionnement.html">Découvrir le parcours</a>
+        </div>
+        <p class="trust-line">Aucune écriture n’est exportée sans validation humaine.</p>
+      </div>
+      <div class="dashboard-card" aria-label="Aperçu du tableau de contrôle">
+        <div class="dashboard-head"><span>Tableau de contrôle</span><span class="status">Pilote V1</span></div>
+        <div class="metric"><strong>24</strong><span>pièces importées</span></div>
+        <div class="metric"><strong>18</strong><span>prêtes à valider</span></div>
+        <div class="metric warning"><strong>6</strong><span>à vérifier</span></div>
+        <div class="confidence"><span>Confiance d’extraction</span><strong>96 %</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="solution">
+      <div class="section-heading">
+        <p class="eyebrow">Une préparation plus fluide</p>
+        <h2>Moins de ressaisie, plus de temps pour le contrôle</h2>
+        <p>La V1 accompagne les équipes sur les factures d’achat et de vente sans remplacer le logiciel comptable ni le jugement professionnel.</p>
+      </div>
+      <div class="cards">
+        <article><span class="number">01</span><h3>Extraction assistée</h3><p>Les champs essentiels — dates, tiers, ICE, IF, HT, TVA et TTC — sont proposés avec un score de confiance.</p></article>
+        <article><span class="number">02</span><h3>Contrôle côte à côte</h3><p>La pièce source et les données extraites restent visibles ensemble pour corriger rapidement chaque incertitude.</p></article>
+        <article><span class="number">03</span><h3>Export traçable</h3><p>Seules les données confirmées sont exportées vers Excel, avec l’historique des corrections et validations.</p></article>
+      </div>
+    </section>
+
+    <section class="section steps-section" id="fonctionnement">
+      <div class="section-heading">
+        <p class="eyebrow">Parcours V1</p>
+        <h2>De la facture PDF à la donnée validée</h2>
+      </div>
+      <ol class="steps">
+        <li><span>1</span><div><h3>Importer</h3><p>Sélectionnez un dossier client et ajoutez une ou plusieurs factures PDF.</p></div></li>
+        <li><span>2</span><div><h3>Analyser</h3><p>L’OCR extrait les champs, détecte les incohérences et propose un classement.</p></div></li>
+        <li><span>3</span><div><h3>Contrôler</h3><p>Le comptable compare, corrige et confirme les informations proposées.</p></div></li>
+        <li><span>4</span><div><h3>Exporter</h3><p>Les données validées sont préparées pour Excel et le processus comptable existant.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section control-section" id="securite">
+      <div>
+        <p class="eyebrow">Humain dans la boucle</p>
+        <h2>L’IA propose. Le professionnel décide.</h2>
+        <p>Les scores de confiance rendent les incertitudes visibles. Les doublons potentiels et les écarts de montants sont signalés avant validation.</p>
+      </div>
+      <ul class="check-list">
+        <li>Validation humaine obligatoire</li>
+        <li>Lien conservé avec la pièce source</li>
+        <li>Historique des corrections</li>
+        <li>Droits d’accès par rôle et dossier</li>
+      </ul>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div>
+        <p class="eyebrow">Projet pilote</p>
+        <h2>Évaluez Fiduciaire IA sur vos flux réels</h2>
+        <p>Cette démonstration présente le parcours V1. N’utilisez aucune donnée client réelle dans ce formulaire.</p>
+      </div>
+      <form id="demo-form" novalidate>
+        <label for="name">Nom <span aria-hidden="true">*</span></label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">E-mail professionnel <span aria-hidden="true">*</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Votre besoin</label>
+        <textarea id="message" name="message" rows="3" placeholder="Ex. volume mensuel et flux prioritaire"></textarea>
+        <button class="button primary" type="submit">Préparer ma demande</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>© <span id="year"></span> Fiduciaire IA — Démonstrateur pédagogique V1.</p></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
